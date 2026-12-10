@@ -29,7 +29,7 @@
 
 [♡ dragoneyecookie](https://github.com/DragonEyeCookie)
 
-[♡ dark cacao](https://github.com/DARK-CACAO)
+[♡ dark cacao](https://github.com/DARK-CACAO) grr bark bark throws tomatoes
 
 [♡ cherri](https://github.com/cherriiaxo)
  
