@@ -19,6 +19,6 @@
 
 <p align="center">
  
-hi
+[ᛝ stanley](https://github.com/Cosmicalwaves)
 
 ────୨ৎ────
