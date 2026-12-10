@@ -2,7 +2,7 @@
 
 ![image alt](https://media.tenor.com/pzGGY-FTGi0AAAAm/nekomimiyu-mii.webp)
 
-────୨ৎ────
+![image alt](https://media.tenor.com/888m7n5IZvUAAAAm/ribbon-discord.webp
 
  [ᛝ strawpage](https://yekita-16.straw.page)
 
@@ -12,7 +12,7 @@
 
 [ᛝ prns.cc](https://pronouns.cc/@yekita)
 
-────୨ৎ────
+![image alt](https://media.tenor.com/888m7n5IZvUAAAAm/ribbon-discord.webp)
 
 </details>
 <div align="center"> 
@@ -42,7 +42,3 @@
 tell me if I forgot to add you!
 
 </details>
-
-<div align="center">
-
-![image alt](https://media.tenor.com/888m7n5IZvUAAAAm/ribbon-discord.webp)
