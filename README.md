@@ -40,3 +40,8 @@
 [♡ pinc](https://github.com/PincKore)
 
 tell me if I forgot to add you!
+
+
+<div align="center">
+
+![image alt](https://media.tenor.com/888m7n5IZvUAAAAm/ribbon-discord.webp)
