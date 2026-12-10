@@ -14,8 +14,7 @@
 
 ![image alt](https://media.tenor.com/888m7n5IZvUAAAAm/ribbon-discord.webp)
 
-![image alt](https://pixels.crd.co/assets/images/gallery32/b6ff1382.gif?v=29416114)
-</details>
+![image alt](https://pixels.crd.co/assets/images/gallery32/b6ff1382.gif?v=29416114)</details>
 <div align="center"> 
 <details>
 <summary><ins>friends (˶˃ᆺ˂˶)</ins></summary>
