@@ -10,4 +10,6 @@
 
  [ᛝ guns.lol](https://guns.lol/yekita)
 
+[ᛝ prns.cc](https://pronouns.cc/@yekita)
+
 ────୨ৎ────
