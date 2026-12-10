@@ -49,8 +49,11 @@ tell me if I forgot to add you!
 <summary><ins>some stuff about me ♫</ins></summary>
 
 minor, she ◞ they
+
 ⌖ taurus
+
 intj/infp (?)
+
 taken  platonically(♡ˊ͈ ꒳ ˋ͈)
 
 </details> 
