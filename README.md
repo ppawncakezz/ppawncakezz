@@ -1,4 +1,4 @@
-<div align="center">
+you <div align="center">
 
 ![image alt](https://media.tenor.com/pzGGY-FTGi0AAAAm/nekomimiyu-mii.webp)
 
@@ -32,7 +32,7 @@
 [♡ dark cacao](https://github.com/DARK-CACAO)
 
 [♡ cherri](https://github.com/cherriiaxo)
-
+ 
 [♡ kylee](https://github.com/sproutsbakery)
 
 [♡ raye/ray](https://github.com/s1llyjester)
@@ -44,3 +44,13 @@ tell me if I forgot to add you!
 </details>
 
 ![image alt](https://media.tenor.com/888m7n5IZvUAAAAm/ribbon-discord.webp) 
+
+</details>
+<div align="center"> 
+<details>
+<summary><ins>some stuff about me ♫</ins></summary>
+
+minor, she ◞ they
+⌖ taurus
+intj/infp (?)
+taken  platonically(♡ˊ͈ ꒳ ˋ͈)
