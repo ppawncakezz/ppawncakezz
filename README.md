@@ -12,6 +12,6 @@
 
 [ᛝ prns.cc](https://pronouns.cc/@yekita)
 
-<summary><ins>dni</ins></summary>
+<summary><ins>moots</ins></summary>
 
 ────୨ৎ────
