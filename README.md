@@ -12,6 +12,8 @@
 
 [ᛝ prns.cc](https://pronouns.cc/@yekita)
 
+────୨ৎ────
+
 </details>
 <div align="center"> 
 <details>
@@ -36,7 +38,3 @@
 [♡ raye/ray](https://github.com/s1llyjester)
 
 tell me if I forgot to add you!
-
-<div align="center">
-
-────୨ৎ────
