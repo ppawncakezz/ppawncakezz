@@ -37,4 +37,6 @@
 
 [♡ raye/ray](https://github.com/s1llyjester)
 
+[♡ pinc](https://github.com/PincKore)
+
 tell me if I forgot to add you!
