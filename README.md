@@ -12,6 +12,13 @@
 
 [ᛝ prns.cc](https://pronouns.cc/@yekita)
 
-<summary><ins>moots</ins></summary>
+</details>
+<div align="center"> 
+<details>
+<summary><ins>friends ♡</ins></summary>
+
+<p align="center">
+ 
+hi
 
 ────୨ৎ────
