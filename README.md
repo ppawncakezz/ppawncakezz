@@ -2,7 +2,7 @@
 
 ![image alt](https://media.tenor.com/pzGGY-FTGi0AAAAm/nekomimiyu-mii.webp)
 
-![image alt](https://media.tenor.com/888m7n5IZvUAAAAm/ribbon-discord.webp
+![image alt](https://media.tenor.com/888m7n5IZvUAAAAm/ribbon-discord.webp)
 
  [ᛝ strawpage](https://yekita-16.straw.page)
 
