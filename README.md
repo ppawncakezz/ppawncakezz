@@ -10,3 +10,4 @@
 
  [ᛝ guns.lol](https://guns.lol/yekita)
 
+────୨ৎ────
