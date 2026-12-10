@@ -1,4 +1,4 @@
-you <div align="center">
+<div align="center">
 
 ![image alt](https://media.tenor.com/pzGGY-FTGi0AAAAm/nekomimiyu-mii.webp)
 
@@ -43,8 +43,6 @@ tell me if I forgot to add you!
 
 </details>
 
-![image alt](https://media.tenor.com/888m7n5IZvUAAAAm/ribbon-discord.webp) 
-
 </details>
 <div align="center"> 
 <details>
@@ -54,3 +52,7 @@ minor, she ◞ they
 ⌖ taurus
 intj/infp (?)
 taken  platonically(♡ˊ͈ ꒳ ˋ͈)
+
+</details> 
+
+![image alt](https://media.tenor.com/888m7n5IZvUAAAAm/ribbon-discord.webp) 
