@@ -1,5 +1,7 @@
 <div align="center">
 
+────୨ৎ────
+
 ![image alt](https://media.tenor.com/pzGGY-FTGi0AAAAm/nekomimiyu-mii.webp)
 
  [ᛝ strawpage](https://yekita-16.straw.page)
@@ -8,4 +10,3 @@
 
  [ᛝ guns.lol](https://guns.lol/yekita)
 
-────୨ৎ────
