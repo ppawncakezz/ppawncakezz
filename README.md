@@ -29,4 +29,12 @@
 
 [♡ dark cacao](https://github.com/DARK-CACAO)
 
+[♡ cherri](https://github.com/cherriiaxo)
+
+[♡ kylee](https://github.com/sproutsbakery)
+
+[♡ raye/ray](https://github.com/s1llyjester)
+
+tell me if I forgot to add you!
+
 ────୨ৎ────
