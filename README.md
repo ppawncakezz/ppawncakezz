@@ -42,3 +42,5 @@
 tell me if I forgot to add you!
 
 </details>
+
+![image alt](https://media.tenor.com/888m7n5IZvUAAAAm/ribbon-discord.webp) 
