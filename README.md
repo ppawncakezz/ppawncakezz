@@ -15,7 +15,7 @@
 </details>
 <div align="center"> 
 <details>
-<summary><ins>friends ♡</ins></summary>
+<summary><ins>friends (˶˃ᆺ˂˶)</ins></summary>
 
 <p align="center">
  
