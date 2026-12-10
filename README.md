@@ -41,6 +41,9 @@
 
 tell me if I forgot to add you!
 
+</details>
+<div align="center"> 
+<details>
 
 <div align="center">
 
