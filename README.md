@@ -19,6 +19,14 @@
 
 <p align="center">
  
-[ᛝ stanley](https://github.com/Cosmicalwaves)
+[♡ stanley](https://github.com/Cosmicalwaves)
+
+[♡ moe](https://github.com/c-utesy)
+
+[♡ gail/pink](https://github.com/PinkestClownn)
+
+[♡ dragoneyecookie](https://github.com/DragonEyeCookie)
+
+[♡ dark cacao](https://github.com/DARK-CACAO)
 
 ────୨ৎ────
