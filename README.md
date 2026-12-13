@@ -4,7 +4,7 @@
 
 ![image alt](https://media.tenor.com/888m7n5IZvUAAAAm/ribbon-discord.webp)
 
- [ᛝ strawpage](https://yekita-16.straw.page)
+ [ᛝ strawpage](https://yekitakitayekitapancake.straw.page )
 
  [ᛝ atabook](https://pancakesandpastries.atabook.org/)
 
