@@ -1,6 +1,6 @@
 <div align="center">
 
-![image alt](https://media.tenor.com/pzGGY-FTGi0AAAAm/nekomimiyu-mii.webp)
+![image alt](https://imagepaste.org/v/rervustt.png)
 
 ![image alt](https://media.tenor.com/888m7n5IZvUAAAAm/ribbon-discord.webp)
 
