@@ -1,6 +1,6 @@
 <div align="center">
 
-![image alt](https://tools.kommodo.ai/1ac36abf-3f11-45ac-a230-f54342125f6e)
+![image alt](https://media.tenor.com/KGcqXRQarswAAAAm/goodbye-hello.webp )
 
 ![image alt](https://media.tenor.com/888m7n5IZvUAAAAm/ribbon-discord.webp)
 
