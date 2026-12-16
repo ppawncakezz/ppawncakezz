@@ -2,7 +2,7 @@
 
 ![image alt](https://media.tenor.com/KGcqXRQarswAAAAm/goodbye-hello.webp )
 
-![image alt](https://media.tenor.com/9I3yJ7vfSnYAAAAm/moedesserts-dessertmoe.webp)
+![image alt](https://media.tenor.com/mjWZYEzsVdUAAAAm/strawberry-divider.webp)
 
  [ᛝ strawpage](https://yekitakitayekitapancake.straw.page )
 
@@ -12,7 +12,7 @@
 
 [ᛝ prns.cc](https://pronouns.cc/@yekita)
 
-![image alt](https://media.tenor.com/9I3yJ7vfSnYAAAAm/moedesserts-dessertmoe.webp)
+![image alt](https://media.tenor.com/mjWZYEzsVdUAAAAm/strawberry-divider.webp)
 
 </details>
 <div align="center"> 
