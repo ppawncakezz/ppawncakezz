@@ -39,6 +39,8 @@
 
 [♡ pinc](https://github.com/PincKore)
 
+[♡ fishbucket](https://github.com/Fishbucketsystem)
+
 tell me if I forgot to add you!
 
 </details>
