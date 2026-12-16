@@ -1,6 +1,5 @@
 <div align="center">
 
-![image alt](https://media.tenor.com/BnC79-imx4MAAAAm/cute-pink-dividers-moemoedividers.webp)
 
 ![image alt](https://media.tenor.com/KGcqXRQarswAAAAm/goodbye-hello.webp )
 
@@ -60,4 +59,3 @@ taken  platonically(♡ˊ͈ ꒳ ˋ͈)
 
 </details> 
 
-![image alt](https://media.tenor.com/QbgWZeUMAZoAAAAm/cute-pink-dividers-moemoedividers.webp) 
