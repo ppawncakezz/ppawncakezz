@@ -4,7 +4,7 @@
 
 ![image alt](https://media.tenor.com/KGcqXRQarswAAAAm/goodbye-hello.webp )
 
-![image alt](https://media.tenor.com/888m7n5IZvUAAAAm/ribbon-discord.webp)
+![image alt](https://media.tenor.com/9I3yJ7vfSnYAAAAm/moedesserts-dessertmoe.webp)
 
  [ᛝ strawpage](https://yekitakitayekitapancake.straw.page )
 
@@ -14,7 +14,7 @@
 
 [ᛝ prns.cc](https://pronouns.cc/@yekita)
 
-![image alt](https://media.tenor.com/888m7n5IZvUAAAAm/ribbon-discord.webp)
+![image alt](https://media.tenor.com/9I3yJ7vfSnYAAAAm/moedesserts-dessertmoe.webp)
 
 </details>
 <div align="center"> 
