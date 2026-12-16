@@ -60,4 +60,4 @@ taken  platonically(♡ˊ͈ ꒳ ˋ͈)
 
 </details> 
 
-![image alt](https://media.tenor.com/888m7n5IZvUAAAAm/ribbon-discord.webp) 
+![image alt](https://media.tenor.com/QbgWZeUMAZoAAAAm/cute-pink-dividers-moemoedividers.webp) 
