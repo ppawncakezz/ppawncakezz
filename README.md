@@ -73,6 +73,8 @@ necrophiles
 
 racists
 
+zoophiles
+
 ex friends
 
 people who joke about suicide or/and more stuff
@@ -86,3 +88,6 @@ luminesyrupcookie/those who are associated with her
 etc.
 
 </details>
+
+here's stuff about what lumine/shootingstar did
+[healthychaos' linktree](https://linktr.ee/healthychaos?utm_source=linktree_profile_share&ltsid=92131ba4-06dd-4607-909d-12735c044994)
