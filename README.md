@@ -60,7 +60,7 @@ taken  platonically(♡ˊ͈ ꒳ ˋ͈)
 
 </details> 
 
-/details>
+</details>
 <div align="center"> 
 <details>
 <summary><ins>dni</ins></summary>
