@@ -60,3 +60,29 @@ taken  platonically(♡ˊ͈ ꒳ ˋ͈)
 
 </details> 
 
+/details>
+<div align="center"> 
+<details>
+<summary><ins>dni</ins></summary>
+
+under ten or over 20 dniuf/iwvec
+
+pedophiles
+
+necrophiles
+
+racists
+
+ex friends
+
+people who joke about suicide or/and more stuff
+
+if you are associated with someone problematic
+
+if you are problematic
+
+luminesyrupcookie/those who are associated with her
+
+etc.
+
+</details>
