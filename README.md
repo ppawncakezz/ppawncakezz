@@ -27,7 +27,6 @@
 
 [♡ gail/pink](https://github.com/PinkestClownn)
 
-[♡ dragoneyecookie](https://github.com/DragonEyeCookie)
 
 [♡ dark cacao](https://github.com/DARK-CACAO) grr bark bark throws tomatoes
 
