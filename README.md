@@ -23,7 +23,7 @@
  
 [♡ stanley](https://github.com/Cosmicalwaves)
 
-[♡ moe](https://github.com/Intersex)
+[♡ moe](https://github.com/lntersex)
 
 [♡ gail/pink](https://github.com/PinkestClownn)
 
