@@ -12,7 +12,7 @@
 
 [ᛝ prns.cc](https://pronouns.cc/@yekita)
 
-![image alt](https://media.tenor.com/6qn7evLIVqUAAAAm/cats-divider.webp)
+![image alt](your hawkeye is so cool :D)
 
 </details>
 <div align="center"> 
