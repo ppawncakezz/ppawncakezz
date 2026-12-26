@@ -1,6 +1,6 @@
 <div align="center">
 
-![image alt](https://media.tenor.com/gfH1jtMQohQAAAAm/jesspeon-kawaii.webp)
+![image alt](https://media.tenor.com/Wvx7H00864QAAAAm/cute.webp)
 
 ![image alt](https://media.tenor.com/CNADc1-A1rQAAAAm/cute-moemoedividers.webp)
 
