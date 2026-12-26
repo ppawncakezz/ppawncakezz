@@ -4,7 +4,7 @@
 
 ![image alt](https://media.tenor.com/mjWZYEzsVdUAAAAm/strawberry-divider.webp)
 
- [ᛝ strawpage](https://yekitakitayekitapancake.straw.page )
+ [ᛝ strawpage](https://yekita-16.straw.page )
 
  [ᛝ atabook](https://pancakesandpastries.atabook.org/)
 
