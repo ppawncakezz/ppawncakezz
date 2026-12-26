@@ -4,7 +4,7 @@
 
 ![image alt](https://media.tenor.com/CNADc1-A1rQAAAAm/cute-moemoedividers.webp)
 
- [ᛝ strawpage](https://yekita-16.straw.page )
+ [ᛝ strawpage](https://gamoras-pancake.straw.page )
 
  [ᛝ atabook](https://pancakesandpastries.atabook.org/)
 
