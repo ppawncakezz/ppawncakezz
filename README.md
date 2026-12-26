@@ -1,8 +1,8 @@
 <div align="center">
 
-![image alt](https://media.tenor.com/KGcqXRQarswAAAAm/goodbye-hello.webp )
+![image alt](https://media.tenor.com/gfH1jtMQohQAAAAm/jesspeon-kawaii.webp)
 
-![image alt](https://media.tenor.com/mjWZYEzsVdUAAAAm/strawberry-divider.webp)
+![image alt](https://media.tenor.com/CNADc1-A1rQAAAAm/cute-moemoedividers.webp)
 
  [ᛝ strawpage](https://yekita-16.straw.page )
 
@@ -12,7 +12,7 @@
 
 [ᛝ prns.cc](https://pronouns.cc/@yekita)
 
-![image alt](https://media.tenor.com/mjWZYEzsVdUAAAAm/strawberry-divider.webp)
+![image alt](https://media.tenor.com/6qn7evLIVqUAAAAm/cats-divider.webp)
 
 </details>
 <div align="center"> 
