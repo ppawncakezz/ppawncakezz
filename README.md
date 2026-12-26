@@ -12,7 +12,7 @@
 
 [ᛝ prns.cc](https://pronouns.cc/@yekita)
 
-![image alt](your hawkeye is so cool :D)
+![image alt](https://media.tenor.com/CNADc1-A1rQAAAAm/cute-moemoedividers.webp)
 
 </details>
 <div align="center"> 
