@@ -47,21 +47,6 @@ tell me if I forgot to add you!
 </details>
 <div align="center"> 
 <details>
-<summary><ins>some stuff about me ♫</ins></summary>
-
-minor, she ◞ they
-
-⌖ taurus
-
-intj/infp (?)
-
-taken  platonically(♡ˊ͈ ꒳ ˋ͈)
-
-</details> 
-
-</details>
-<div align="center"> 
-<details>
 <summary><ins>dni</ins></summary>
 
 under ten or over 20 dniuf/iwvec
