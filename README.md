@@ -4,9 +4,9 @@
 
 ![image alt](https://res.cloudinary.com/dtz0urit6/image/upload/q_auto:best,f_png/cloudinary-tools-uploads/ri26oxa9mboiz2o1q2qs)
 
- [ᛝ strawpage](https://gamoras-pancake.straw.page )
+## [ᛝ strawpage](https://gamoras-pancake.straw.page )
 
- [ᛝ atabook](https://pancakesandpastries.atabook.org/)
+## [ᛝ atabook](https://pancakesandpastries.atabook.org/)
 
  [ᛝ guns.lol](https://guns.lol/yekita)
 
