@@ -1,6 +1,6 @@
 <div align="center">
 
-![image alt](https://static.wikia.nocookie.net/characters-in-fiction/images/e/e7/Gamora_Render.png/revision/latest?cb=20190809043133)
+![image alt](https://media.tenor.com/tPShf3mS1DMAAAAM/gamora-gotg.gif)
 
 ![image alt](https://media.tenor.com/4AK_EUBsnE8AAAAM/piano-graphics.gif)
 
