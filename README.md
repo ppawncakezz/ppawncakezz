@@ -1,6 +1,6 @@
 <div align="center">
 
-![image alt](https://res.cloudinary.com/dtz0urit6/image/upload/q_auto:best,f_png/cloudinary-tools-uploads/zp8tq87zuwqkqa6amkyy)
+![image alt](https://res.cloudinary.com/dtz0urit6/image/upload/q_auto:best,f_png/cloudinary-tools-uploads/ruuh43t4z6a1szirjydk)
 
 ![image alt](https://res.cloudinary.com/dtz0urit6/image/upload/q_auto:best,f_png/cloudinary-tools-uploads/ua44enj3zxsji9qe6ncc)
 
