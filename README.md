@@ -1,6 +1,6 @@
 <div align="center">
 
-![image alt](https://media.tenor.com/Wvx7H00864QAAAAm/cute.webp)
+![image alt](https://res.cloudinary.com/dtz0urit6/image/upload/q_auto:best,f_png/cloudinary-tools-uploads/zp8tq87zuwqkqa6amkyy)
 
 ![image alt](https://media.tenor.com/CNADc1-A1rQAAAAm/cute-moemoedividers.webp)
 
