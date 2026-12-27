@@ -40,6 +40,8 @@
 
 [♡ fishbucket](https://github.com/Fishbucketsystem)
 
+[♡ kai](https://github.com/fairykai)
+
 tell me if I forgot to add you!
 
 </details>
