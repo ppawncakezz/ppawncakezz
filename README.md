@@ -2,7 +2,7 @@
 
 ![image alt](https://res.cloudinary.com/dtz0urit6/image/upload/q_auto:best,f_png/cloudinary-tools-uploads/ruuh43t4z6a1szirjydk)
 
-![image alt](https://res.cloudinary.com/dtz0urit6/image/upload/q_auto:best,f_png/cloudinary-tools-uploads/ua44enj3zxsji9qe6ncc)
+![image alt](https://res.cloudinary.com/dtz0urit6/image/upload/q_auto:best,f_png/cloudinary-tools-uploads/ri26oxa9mboiz2o1q2qs)
 
  [ᛝ strawpage](https://gamoras-pancake.straw.page )
 
@@ -12,7 +12,7 @@
 
 [ᛝ prns.cc](https://pronouns.cc/@yekita)
 
-![image alt](https://res.cloudinary.com/dtz0urit6/image/upload/q_auto:best,f_png/cloudinary-tools-uploads/ua44enj3zxsji9qe6ncc)
+![image alt](https://res.cloudinary.com/dtz0urit6/image/upload/q_auto:best,f_png/cloudinary-tools-uploads/ri26oxa9mboiz2o1q2qs)
 
 </details>
 <div align="center"> 
