@@ -1,8 +1,8 @@
 <div align="center">
 
-![image alt](https://static.wikia.nocookie.net/characters-in-fiction/images/e/e7/Gamora_Render.png/revision/latest?cb=20190809043133)
-
 ![image alt](https://media.tenor.com/ywD4TxmkPJwAAAAM/red-spider-lily-red-divider.gif)
+
+![image alt](https://static.wikia.nocookie.net/characters-in-fiction/images/e/e7/Gamora_Render.png/revision/latest?cb=20190809043133)
 
 ## [ᛝ strawpage](https://gamoras-pancake.straw.page )
 
