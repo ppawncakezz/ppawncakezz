@@ -4,13 +4,13 @@
 
 ![image alt](https://media.tenor.com/4AK_EUBsnE8AAAAM/piano-graphics.gif)
 
-## [ᛝ strawpage](https://gamoras-pancake.straw.page )
+ [ᛝ strawpage](https://gamoras-pancake.straw.page )
 
-## [ᛝ atabook](https://pancakesandpastries.atabook.org/)
+ [ᛝ atabook](https://pancakesandpastries.atabook.org/)
 
-## [ᛝ guns.lol](https://guns.lol/yekita)
+ [ᛝ guns.lol](https://guns.lol/yekita)
 
-## [ᛝ prns.cc](https://pronouns.cc/@yekita)
+ [ᛝ prns.cc](https://pronouns.cc/@yekita)
 
 ![image alt](https://media.tenor.com/4AK_EUBsnE8AAAAM/piano-graphics.gif)
 
