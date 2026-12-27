@@ -8,9 +8,9 @@
 
 ## [ᛝ atabook](https://pancakesandpastries.atabook.org/)
 
- [ᛝ guns.lol](https://guns.lol/yekita)
+## [ᛝ guns.lol](https://guns.lol/yekita)
 
-[ᛝ prns.cc](https://pronouns.cc/@yekita)
+## [ᛝ prns.cc](https://pronouns.cc/@yekita)
 
 ![image alt](https://res.cloudinary.com/dtz0urit6/image/upload/q_auto:best,f_png/cloudinary-tools-uploads/ri26oxa9mboiz2o1q2qs)
 
