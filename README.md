@@ -1,8 +1,8 @@
 <div align="center">
 
-![image alt](https://res.cloudinary.com/dtz0urit6/image/upload/q_auto:best,f_png/cloudinary-tools-uploads/ruuh43t4z6a1szirjydk)
+![image alt](https://static.wikia.nocookie.net/characters-in-fiction/images/e/e7/Gamora_Render.png/revision/latest?cb=20190809043133)
 
-![image alt](https://res.cloudinary.com/dtz0urit6/image/upload/q_auto:best,f_png/cloudinary-tools-uploads/ri26oxa9mboiz2o1q2qs)
+![image alt](https://media.tenor.com/ywD4TxmkPJwAAAAM/red-spider-lily-red-divider.gif)
 
 ## [ᛝ strawpage](https://gamoras-pancake.straw.page )
 
