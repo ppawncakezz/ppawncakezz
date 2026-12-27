@@ -1,6 +1,6 @@
 <div align="center">
 
-![image alt](https://media.tenor.com/ywD4TxmkPJwAAAAM/red-spider-lily-red-divider.gif)
+![image alt](https://media.tenor.com/4AK_EUBsnE8AAAAM/piano-graphics.gif)
 
 ![image alt](https://static.wikia.nocookie.net/characters-in-fiction/images/e/e7/Gamora_Render.png/revision/latest?cb=20190809043133)
 
@@ -12,7 +12,7 @@
 
 ## [ᛝ prns.cc](https://pronouns.cc/@yekita)
 
-![image alt](https://res.cloudinary.com/dtz0urit6/image/upload/q_auto:best,f_png/cloudinary-tools-uploads/ri26oxa9mboiz2o1q2qs)
+![image alt](https://media.tenor.com/4AK_EUBsnE8AAAAM/piano-graphics.gif)
 
 </details>
 <div align="center"> 
