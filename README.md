@@ -27,7 +27,6 @@
 
 [♡ gail/pink](https://github.com/PinkestClownn)
 
-
 [♡ dark cacao](https://github.com/DARK-CACAO) grr bark bark throws tomatoes
 
 [♡ cherri](https://github.com/cherriiaxo)
@@ -41,6 +40,8 @@
 [♡ fishbucket](https://github.com/Fishbucketsystem)
 
 [♡ kai](https://github.com/fairykai)
+
+[♡ eden](https://github.com/QUICKS7LVER)
 
 tell me if I forgot to add you!
 
